@@ -1,0 +1,11 @@
+name = "findback-v2"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+[[d1_databases]]
+binding = "DB"
+database_name = "findback-v2"
+database_id = "REPLACE_WITH_NEW_D1_ID"
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "findback-v2-private"
